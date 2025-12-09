@@ -1,6 +1,6 @@
 import java.io.*;
 
-class Geeks
+class geeksfogeeks
 {
     // Function to print N Fibonacci Number
     static void Fibonacci(int N)
@@ -28,3 +28,4 @@ class Geeks
         Fibonacci(N);
     }
 }
+
